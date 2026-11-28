@@ -24,6 +24,7 @@ GitHub Pages publishes only the `docs/` folder. Files outside it (like this one)
 - Every page links styles and pages with root paths (`/style.css`, `/work/`), which work on github.io and on a custom domain.
 - **The header and the contact band plus footer are repeated on every page.** If you change one, change it on every page (eight pages, counting each essay).
 - The header is sticky: it stays pinned to the top while scrolling. `[id] { scroll-margin-top }` in `style.css` keeps anchor links from landing under it; if the header gets taller, raise that value.
+- The Home photo is `docs/images/home.jpg` (2000 x 684), shown full width, 380px tall (260px on phones), with the sides trimmed to fit. Dave is right of center, so `object-position: 80% center` on `.home-photo` keeps him in view on phones. To change it, replace that file (ideally about 2200 x 780, under 300 KB, with no location visible) and update the `width`/`height` on its `<img>` tag in `docs/index.html`.
 - The About photo is `docs/images/dave.jpg` (556 x 695, cropped so only Dave is in frame; shown at 280px wide on desktop, 220px on phones). To change it, replace that file and update the `width`/`height` on its `<img>` tag in `docs/about/index.html`.
 - **Every link to an outside site opens in a new tab:** add `target="_blank" rel="noopener"` to any `<a href="https://...">`. This covers LinkedIn (footer and About), sources cited in essays, and any new outside link. Links between pages of this site (`/work/`, `/writing/...`, `#contact`) and the `mailto:` email link open normally.
 - Menu: wordmark "Dave Criswell." (period in accent) links Home, then Work · Playbook & AI · Writing · About · Say hello. Say hello jumps to the contact band (`#contact`) on the current page. The current page's link gets `aria-current="page"`. On phones the menu sits on its own line under the wordmark; the phone `scroll-margin-top` allows for that.
@@ -31,7 +32,7 @@ GitHub Pages publishes only the `docs/` folder. Files outside it (like this one)
 
 ## Page structure
 Every page ends with the dark contact band ("Say hello.", Email me and LinkedIn buttons) and the footer ("© 2026 Dave Criswell · Built with Claude Code").
-- **Home:** hero ("Hi, I'm Dave." with the hand-drawn underline), photo (placeholder until Dave supplies a running or riding photo), How I think (three numbered cards), A little about me, Selected work (four rows, no status), Writing (the two newest essays) beside the Now panel. No testimonial on Home. When a new essay is added, it replaces the older of the two on Home.
+- **Home:** hero ("Hi, I'm Dave." with the hand-drawn underline), photo (Dave trail running), How I think (three numbered cards), A little about me, Selected work (four rows, no status), Writing (the two newest essays) beside the Now panel. No testimonial on Home. When a new essay is added, it replaces the older of the two on Home.
 - **Work:** H1 and intro, At Select Soccer Club (five case studies), Earlier, in software (two columns), Greg Goodson pull quote.
 - **Playbook & AI:** header, stat row (63 · 6 · 10 · 30+), four cards, Anatomy of a play beside the sample play, Plays that run as skills, How it stays current (five numbered cards), then The workspace behind it and Guardrails I build in as two grey panels.
 - **Writing:** H1 and intro, then the essay list (date and topic left, title, summary, Read →).
@@ -77,7 +78,6 @@ First person, plain-spoken, calm, and warm, with real empathy for the people who
 - Every multi-column row wraps or stacks on phones; check at 390px, 768px, and 1280px.
 
 ## Open items
-- **Home photo:** Dave to supply a photo of himself running or riding on a road or trail. Replace the `.photo-placeholder` div in `docs/index.html` with an `<img>` (full width, 380px tall, 20px corners).
 - **Custom domain:** finish GitHub's Pages settings (step 3 below).
 - **Optional:** a short Avid4 Adventure or Bonusly case study to cover 2017 to 2023.
 
